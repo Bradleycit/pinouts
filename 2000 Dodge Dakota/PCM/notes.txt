@@ -1,0 +1,2 @@
+
+I was able to change vin and mileage in pcm with launch scan tool.
